@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <clipPath id="circle-clip-penguin">
+      <circle cx="100" cy="100" r="100"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#circle-clip-penguin)">
+    <!-- Background -->
+    <circle cx="100" cy="100" r="100" fill="#CED2D9"/>
+    <!-- Penguin Body & Flippers -->
+    <path d="M 100 54 C 66 54, 54 84, 52 122 C 48 152, 34 176, 36 186 C 40 192, 54 176, 58 166 L 56 205 L 144 205 L 142 166 C 146 176, 160 192, 164 186 C 166 176, 152 152, 148 122 C 146 84, 134 54, 100 54 Z" fill="#464952" stroke="#2D2E33" stroke-width="5" stroke-linejoin="round"/>
+    <!-- White Face & Belly -->
+    <path d="M 100 76 C 88 76, 82 82, 76 82 C 66 82, 62 94, 66 106 C 70 116, 76 120, 74 128 C 64 146, 60 176, 62 205 L 138 205 C 140 176, 136 146, 126 128 C 124 120, 130 116, 134 106 C 138 94, 134 82, 124 82 C 118 82, 112 76, 100 76 Z" fill="#FFFFFF"/>
+    <!-- Eyes -->
+    <circle cx="80" cy="100" r="6.5" fill="#2D2E33"/>
+    <circle cx="78" cy="98" r="2" fill="#FFFFFF"/>
+    <circle cx="120" cy="100" r="6.5" fill="#2D2E33"/>
+    <circle cx="118" cy="98" r="2" fill="#FFFFFF"/>
+    <!-- Beak -->
+    <path d="M 90 110 C 90 104, 110 104, 110 110 C 110 116, 104 121, 100 121 C 96 121, 90 116, 90 110 Z" fill="#F4A836" stroke="#2D2E33" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 91 112 Q 100 117 109 112" fill="none" stroke="#2D2E33" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- Bowtie -->
+    <polygon points="100,142 84,132 84,152" fill="#EB6B7A" stroke="#2D2E33" stroke-width="4" stroke-linejoin="round"/>
+    <polygon points="100,142 116,132 116,152" fill="#EB6B7A" stroke="#2D2E33" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="100" cy="142" r="5" fill="#EB6B7A" stroke="#2D2E33" stroke-width="3.5"/>
+  </g>
+</svg>

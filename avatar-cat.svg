@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <clipPath id="circle-clip-cat">
+      <circle cx="100" cy="100" r="100"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#circle-clip-cat)">
+    <!-- Background -->
+    <circle cx="100" cy="100" r="100" fill="#F9EE6E"/>
+    <!-- Body -->
+    <path d="M 48 205 C 50 152, 150 152, 152 205 Z" fill="#F49B42" stroke="#3D2616" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Chest White Patch -->
+    <path d="M 74 205 C 74 172, 126 172, 126 205 Z" fill="#FFFFFF"/>
+    <!-- Head & Ears -->
+    <path d="M 52 104 L 46 48 L 80 68 C 93 64, 107 64, 120 68 L 154 48 L 148 104 C 154 134, 132 156, 100 156 C 68 156, 46 134, 52 104 Z" fill="#F49B42" stroke="#3D2616" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Inner Ears -->
+    <polygon points="56,64 54,88 73,74" fill="#F9B886"/>
+    <polygon points="144,64 146,88 127,74" fill="#F9B886"/>
+    <!-- White Face Blaze & Muzzle -->
+    <path d="M 100 66 L 93 108 C 72 110, 56 122, 62 140 C 72 152, 128 152, 138 140 C 144 122, 128 110, 107 108 Z" fill="#FFFFFF"/>
+    <!-- Happy Closed Eyes -->
+    <path d="M 67 105 Q 76 95 85 105" fill="none" stroke="#3D2616" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 115 105 Q 124 95 133 105" fill="none" stroke="#3D2616" stroke-width="5" stroke-linecap="round"/>
+    <!-- Nose -->
+    <path d="M 94 116 L 106 116 L 100 123 Z" fill="#3D2616" stroke="#3D2616" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Mouth -->
+    <path d="M 88 128 Q 94 135 100 127 Q 106 135 112 128" fill="none" stroke="#3D2616" stroke-width="4.5" stroke-linecap="round"/>
+    <!-- Whiskers -->
+    <line x1="34" y1="112" x2="58" y2="116" stroke="#3D2616" stroke-width="4" stroke-linecap="round"/>
+    <line x1="32" y1="124" x2="57" y2="124" stroke="#3D2616" stroke-width="4" stroke-linecap="round"/>
+    <line x1="36" y1="136" x2="59" y2="132" stroke="#3D2616" stroke-width="4" stroke-linecap="round"/>
+    <line x1="166" y1="112" x2="142" y2="116" stroke="#3D2616" stroke-width="4" stroke-linecap="round"/>
+    <line x1="168" y1="124" x2="143" y2="124" stroke="#3D2616" stroke-width="4" stroke-linecap="round"/>
+    <line x1="164" y1="136" x2="141" y2="132" stroke="#3D2616" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <clipPath id="circle-clip-hero">
+      <circle cx="100" cy="100" r="100"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#circle-clip-hero)">
+    <!-- Background -->
+    <circle cx="100" cy="100" r="100" fill="#F59B38"/>
+    <!-- Cape -->
+    <path d="M 52 152 Q 100 165 148 152 L 158 175 Q 100 185 42 175 Z" fill="#F7D147" stroke="#3D2616" stroke-width="4.5" stroke-linejoin="round"/>
+    <!-- Suit Torso -->
+    <path d="M 54 205 C 54 156, 146 156, 146 205 Z" fill="#2E86DE" stroke="#3D2616" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Left Arm -->
+    <path d="M 58 164 L 38 186 L 52 205 L 68 205 L 58 188 L 70 176" fill="#2E86DE" stroke="#3D2616" stroke-width="4.5" stroke-linejoin="round"/>
+    <!-- Right Arm -->
+    <path d="M 142 164 L 162 186 L 148 205 L 132 205 L 142 188 L 130 176" fill="#2E86DE" stroke="#3D2616" stroke-width="4.5" stroke-linejoin="round"/>
+    <!-- Chest Emblem -->
+    <polygon points="84,174 116,174 100,196" fill="#F7D147" stroke="#3D2616" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Ear Wings -->
+    <path d="M 52 88 L 32 72 L 38 86 L 28 88 L 38 98 L 32 106 L 52 108 Z" fill="#FFFFFF" stroke="#3D2616" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 148 88 L 168 72 L 162 86 L 172 88 L 162 98 L 168 106 L 148 108 Z" fill="#FFFFFF" stroke="#3D2616" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Head Face Base -->
+    <circle cx="100" cy="104" r="48" fill="#FAD2B8" stroke="#3D2616" stroke-width="5"/>
+    <!-- Cowl / Mask -->
+    <path d="M 52 104 C 52 72, 72 56, 100 56 C 128 56, 148 72, 148 104 C 148 114, 136 122, 122 122 C 110 122, 105 114, 100 114 C 95 114, 90 122, 78 122 C 64 122, 52 114, 52 104 Z" fill="#D93829" stroke="#3D2616" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Helmet Fin Lines -->
+    <path d="M 86 58 L 82 88 M 114 58 L 118 88" stroke="#3D2616" stroke-width="4" stroke-linecap="round"/>
+    <!-- Eye Cutouts -->
+    <ellipse cx="77" cy="104" rx="14" ry="10" fill="#FFFFFF" stroke="#3D2616" stroke-width="4"/>
+    <ellipse cx="123" cy="104" rx="14" ry="10" fill="#FFFFFF" stroke="#3D2616" stroke-width="4"/>
+    <!-- Pupils -->
+    <circle cx="78" cy="104" r="5" fill="#3D2616"/>
+    <circle cx="76.5" cy="102.5" r="1.8" fill="#FFFFFF"/>
+    <circle cx="122" cy="104" r="5" fill="#3D2616"/>
+    <circle cx="120.5" cy="102.5" r="1.8" fill="#FFFFFF"/>
+    <!-- Smile & Nose -->
+    <path d="M 96 125 Q 100 128 104 125" fill="none" stroke="#3D2616" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M 90 135 Q 100 142 110 135" fill="none" stroke="#3D2616" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>
