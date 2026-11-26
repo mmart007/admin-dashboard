@@ -6,7 +6,7 @@
 :root {
     --site-blue: rgb(25, 150, 220);
     --site-gray: rgb(214, 213, 213); 
-}
+    --icon-size: 1.5rem;}
 
 body{
     display: grid;
@@ -42,11 +42,13 @@ body{
     display: grid;
     grid-template-columns: 32px 32px max-content;
     gap: 16px;
+    align-items: center;
 }
 
 #sidebar{
     grid-row: 1/3;
     background-color: var(--site-blue); 
+    color: white;
     height: 100vh;
     padding: 1rem;
     display: grid;
@@ -84,7 +86,7 @@ button{
     --iconSize: 1.5rem;
     width: var(--iconSize);
     height: var(--iconSize);
-    border: 1px solid green; 
+    filter: invert(); 
 }
 
 .side-row > *, .side-head > * {
@@ -93,9 +95,29 @@ button{
 
 .side-head {
     font-size: 1.5em;
+    font-weight: 700;
 }
 
 .side-head .icon {
     width: calc(var(--iconSize) * 1.5);
     height: calc(var(--iconSize) * 1.5);
+}
+
+
+#user-big{
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    grid-template-rows: repeat(2, auto);
+    justify-content: start;
+    align-content: center;
+    column-gap: 12px;
+}
+
+#header img{
+    height: calc(var(--icon-size) * 1.5);
+}
+
+#header .profile-big{
+    grid-row: 1/3;
+    height: calc(var(--icon-size) * 2);
 }
