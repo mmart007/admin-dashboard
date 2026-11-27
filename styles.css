@@ -49,7 +49,7 @@ body{
     grid-row: 1/3;
     background-color: var(--site-blue); 
     color: white;
-    height: 100vh;
+    min-height: 100vh;
     padding: 1rem;
     display: grid;
     grid-auto-rows: max-content;
@@ -59,8 +59,6 @@ body{
 
 #sidebar > * {
     display: grid;
-    grid-auto-rows: max-content;
-    align-content: start;
     gap: 0.5rem;
 }
 
@@ -68,7 +66,6 @@ body{
     background-color: var(--site-gray);
     display: grid;
     grid-template-columns: 3fr 1fr;
-    grid-template-rows: repeat(2, auto)
 }
 
 button{
@@ -86,7 +83,6 @@ button{
 }
 
 .icon {
-    --icon-size: 1.5rem;
     width: var(--icon-size);
     height: var(--icon-size);
     filter: invert(); 
@@ -184,13 +180,13 @@ button{
 }
 
 #announcement-container, #trend-container{
-    border: none;
     border-radius: 12px;
     background-color: white;
     padding: 1rem;
     display: grid;
     gap: 0.5rem;
     font-size: 0.8rem;
+    line-height: 1.2;
 
 }
 
@@ -201,13 +197,12 @@ hr{
 .trend{
     display: grid; 
     grid-template-columns: 1fr 3fr;
-    grid-template-rows: repeat(2, auto);
 
 }
 
 .trend-icon{
     grid-row: 1/3;
-    height: 3rem;
+    height: calc(var(--icon-size) *2);
 }
 
 .userName{
