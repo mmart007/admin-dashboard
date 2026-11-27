@@ -66,6 +66,9 @@ body{
 
 #main-content{
     background-color: var(--site-gray);
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    grid-template-rows: repeat(2, auto)
 }
 
 button{
@@ -83,9 +86,9 @@ button{
 }
 
 .icon {
-    --iconSize: 1.5rem;
-    width: var(--iconSize);
-    height: var(--iconSize);
+    --icon-size: 1.5rem;
+    width: var(--icon-size);
+    height: var(--icon-size);
     filter: invert(); 
 }
 
@@ -99,8 +102,8 @@ button{
 }
 
 .side-head .icon {
-    width: calc(var(--iconSize) * 1.5);
-    height: calc(var(--iconSize) * 1.5);
+    width: calc(var(--icon-size) * 1.5);
+    height: calc(var(--icon-size) * 1.5);
 }
 
 
@@ -120,4 +123,66 @@ button{
 #header .profile-big{
     grid-row: 1/3;
     height: calc(var(--icon-size) * 2);
+}
+
+#projects{
+    align-self: start;
+    padding: 2%;
+    display: grid;
+    grid-template-rows: auto;
+    grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+
+    gap: 1rem;
+    grid-auto-rows: 1fr; 
+    grid-row: 1/3;
+    grid-column: 1/2;  
+}
+
+#projects h2{
+    grid-column:1/-1;
+}
+
+.project-card {
+    background-color: white;
+    border-left: 6px orange solid;
+    border-radius: 12px;
+    padding: 1rem;
+
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.project-card p {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2; /* Adjust line count to fit inside max-height */
+    line-clamp: 2;
+    overflow: hidden;
+}
+
+.card-icon-grp{
+    margin-top: auto;
+    align-self: flex-end;
+    padding-top: 0.5rem;
+
+    display: flex;
+    gap: 0.51rem;
+}
+
+.card-icon{
+    width: var(--icon-size);
+    height: var(--icon-size);
+}
+
+#announcements{
+    grid-column:2/3;
+    grid-row: 1/2;
+    background-color: yellow;
+}
+
+#trending{
+    grid-column:2/3;
+    grid-row:2/3;
+    background-color: orange;
 }
